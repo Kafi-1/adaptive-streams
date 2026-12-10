@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "domain": "kafi-tv.xyz.ci",
+  "total": 74,
+  "note": "Static routing manifest. GitHub Pages does not rewrite these routes from JSON alone; a Worker or generated alias files are required.",
+  "channels": [
+    {
+      "route": "/colors-cineplex-uk.m3u8",
+      "name": "Colors Cineplex UK",
+      "source": "/streams/gb/YuppTV/ColorsCineplexUK.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8"
+    },
+    {
+      "route": "/colors-rishtey-uk.m3u8",
+      "name": "Colors Rishtey UK",
+      "source": "/streams/gb/YuppTV/ColorsRishteyUK.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/gb/YuppTV/ColorsRishteyUK.m3u8"
+    },
+    {
+      "route": "/utsav-bharat.m3u8",
+      "name": "Utsav Bharat",
+      "source": "/streams/gb/YuppTV/UtsavBharat.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/gb/YuppTV/UtsavBharat.m3u8"
+    },
+    {
+      "route": "/utsav-plus.m3u8",
+      "name": "Utsav Plus",
+      "source": "/streams/gb/YuppTV/UtsavPlus.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/gb/YuppTV/UtsavPlus.m3u8"
+    },
+    {
+      "route": "/history-tv18-hd.m3u8",
+      "name": "History TV18 HD",
+      "source": "/streams/in/HistoryTV18HD.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/HistoryTV18HD.m3u8"
+    },
+    {
+      "route": "/jawahar-channel.m3u8",
+      "name": "Jawahar Channel",
+      "source": "/streams/in/JawaharChannel.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/JawaharChannel.m3u8"
+    },
+    {
+      "route": "/animal-planet-hd.m3u8",
+      "name": "Animal Planet HD",
+      "source": "/streams/in/MaxDigitalTV/AnimalPlanetHD.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/MaxDigitalTV/AnimalPlanetHD.m3u8"
+    },
+    {
+      "route": "/cartoon-network-hd.m3u8",
+      "name": "Cartoon Network HD",
+      "source": "/streams/in/MaxDigitalTV/CartoonNetworkHD.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/MaxDigitalTV/CartoonNetworkHD.m3u8"
+    },
+    {
+      "route": "/discovery-hd.m3u8",
+      "name": "Discovery HD",
+      "source": "/streams/in/MaxDigitalTV/DiscoveryHD.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/MaxDigitalTV/DiscoveryHD.m3u8"
+    },
+    {
+      "route": "/discovery-science.m3u8",
+      "name": "Discovery Science",
+      "source": "/streams/in/MaxDigitalTV/DiscoveryScience.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/MaxDigitalTV/DiscoveryScience.m3u8"
+    },
+    {
+      "route": "/tlchd.m3u8",
+      "name": "TLCHD",
+      "source": "/streams/in/MaxDigitalTV/TLCHD.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/MaxDigitalTV/TLCHD.m3u8"
+    },
+    {
+      "route": "/ntctv.m3u8",
+      "name": "NTCTV",
+      "source": "/streams/in/NTCTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/NTCTV.m3u8"
+    },
+    {
+      "route": "/sri-sankara.m3u8",
+      "name": "Sri Sankara",
+      "source": "/streams/in/SriSankara.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/SriSankara.m3u8"
+    },
+    {
+      "route": "/subin-tv.m3u8",
+      "name": "Subin TV",
+      "source": "/streams/in/SubinTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/SubinTV.m3u8"
+    },
+    {
+      "route": "/ultimate-tv.m3u8",
+      "name": "Ultimate TV",
+      "source": "/streams/in/UltimateTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/UltimateTV.m3u8"
+    },
+    {
+      "route": "/asianet-hd.m3u8",
+      "name": "Asianet HD",
+      "source": "/streams/in/YuppTV/AsianetHD.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/AsianetHD.m3u8"
+    },
+    {
+      "route": "/athavan-tv.m3u8",
+      "name": "Athavan TV",
+      "source": "/streams/in/YuppTV/AthavanTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/AthavanTV.m3u8"
+    },
+    {
+      "route": "/big-tv.m3u8",
+      "name": "Big TV",
+      "source": "/streams/in/YuppTV/BigTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/BigTV.m3u8"
+    },
+    {
+      "route": "/colors-gujarati.m3u8",
+      "name": "Colors Gujarati",
+      "source": "/streams/in/YuppTV/ColorsGujarati.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/ColorsGujarati.m3u8"
+    },
+    {
+      "route": "/etvtelangana.m3u8",
+      "name": "ETVTelangana",
+      "source": "/streams/in/YuppTV/ETVTelangana.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/ETVTelangana.m3u8"
+    },
+    {
+      "route": "/jaihind-tv.m3u8",
+      "name": "Jaihind TV",
+      "source": "/streams/in/YuppTV/JaihindTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/JaihindTV.m3u8"
+    },
+    {
+      "route": "/jeevan-tv.m3u8",
+      "name": "Jeevan TV",
+      "source": "/streams/in/YuppTV/JeevanTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/JeevanTV.m3u8"
+    },
+    {
+      "route": "/kalaignar-seithigal.m3u8",
+      "name": "Kalaignar Seithigal",
+      "source": "/streams/in/YuppTV/KalaignarSeithigal.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/KalaignarSeithigal.m3u8"
+    },
+    {
+      "route": "/krishna-vani.m3u8",
+      "name": "Krishna Vani",
+      "source": "/streams/in/YuppTV/KrishnaVani.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/KrishnaVani.m3u8"
+    },
+    {
+      "route": "/madha-tv.m3u8",
+      "name": "Madha TV",
+      "source": "/streams/in/YuppTV/MadhaTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/MadhaTV.m3u8"
+    },
+    {
+      "route": "/mana-tv.m3u8",
+      "name": "Mana TV",
+      "source": "/streams/in/YuppTV/ManaTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/ManaTV.m3u8"
+    },
+    {
+      "route": "/mazhavil-manorama-international.m3u8",
+      "name": "Mazhavil Manorama International",
+      "source": "/streams/in/YuppTV/MazhavilManoramaInternational.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/MazhavilManoramaInternational.m3u8"
+    },
+    {
+      "route": "/mirror-now.m3u8",
+      "name": "Mirror Now",
+      "source": "/streams/in/YuppTV/MirrorNow.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/MirrorNow.m3u8"
+    },
+    {
+      "route": "/ndtv24x7.m3u8",
+      "name": "NDTV24x7",
+      "source": "/streams/in/YuppTV/NDTV24x7.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/NDTV24x7.m3u8"
+    },
+    {
+      "route": "/ndtvgood-times.m3u8",
+      "name": "NDTVGood Times",
+      "source": "/streams/in/YuppTV/NDTVGoodTimes.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/NDTVGoodTimes.m3u8"
+    },
+    {
+      "route": "/ndtvindia.m3u8",
+      "name": "NDTVIndia",
+      "source": "/streams/in/YuppTV/NDTVIndia.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/NDTVIndia.m3u8"
+    },
+    {
+      "route": "/pmc.m3u8",
+      "name": "PMC",
+      "source": "/streams/in/YuppTV/PMC.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/PMC.m3u8"
+    },
+    {
+      "route": "/polimer-news.m3u8",
+      "name": "Polimer News",
+      "source": "/streams/in/YuppTV/PolimerNews.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/PolimerNews.m3u8"
+    },
+    {
+      "route": "/polimer-tv.m3u8",
+      "name": "Polimer TV",
+      "source": "/streams/in/YuppTV/PolimerTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/PolimerTV.m3u8"
+    },
+    {
+      "route": "/puthuyugam-tv.m3u8",
+      "name": "Puthuyugam TV",
+      "source": "/streams/in/YuppTV/PuthuyugamTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/PuthuyugamTV.m3u8"
+    },
+    {
+      "route": "/republic-bangla.m3u8",
+      "name": "Republic Bangla",
+      "source": "/streams/in/YuppTV/RepublicBangla.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/RepublicBangla.m3u8"
+    },
+    {
+      "route": "/republic-bharat.m3u8",
+      "name": "Republic Bharat",
+      "source": "/streams/in/YuppTV/RepublicBharat.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/RepublicBharat.m3u8"
+    },
+    {
+      "route": "/republic-kannada.m3u8",
+      "name": "Republic Kannada",
+      "source": "/streams/in/YuppTV/RepublicKannada.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/RepublicKannada.m3u8"
+    },
+    {
+      "route": "/republic-tv.m3u8",
+      "name": "Republic TV",
+      "source": "/streams/in/YuppTV/RepublicTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/RepublicTV.m3u8"
+    },
+    {
+      "route": "/shalom-tv.m3u8",
+      "name": "Shalom TV",
+      "source": "/streams/in/YuppTV/ShalomTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/ShalomTV.m3u8"
+    },
+    {
+      "route": "/sivan-tv.m3u8",
+      "name": "Sivan TV",
+      "source": "/streams/in/YuppTV/SivanTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/SivanTV.m3u8"
+    },
+    {
+      "route": "/studio-one-plus.m3u8",
+      "name": "Studio One Plus",
+      "source": "/streams/in/YuppTV/StudioOnePlus.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/StudioOnePlus.m3u8"
+    },
+    {
+      "route": "/tnews.m3u8",
+      "name": "TNews",
+      "source": "/streams/in/YuppTV/TNews.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/TNews.m3u8"
+    },
+    {
+      "route": "/times-now-navbharat.m3u8",
+      "name": "Times Now Navbharat",
+      "source": "/streams/in/YuppTV/TimesNowNavbharat.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/TimesNowNavbharat.m3u8"
+    },
+    {
+      "route": "/v6-news.m3u8",
+      "name": "V6 News",
+      "source": "/streams/in/YuppTV/V6News.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/V6News.m3u8"
+    },
+    {
+      "route": "/vanitha-tv.m3u8",
+      "name": "Vanitha TV",
+      "source": "/streams/in/YuppTV/VanithaTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/VanithaTV.m3u8"
+    },
+    {
+      "route": "/vendhar-tv.m3u8",
+      "name": "Vendhar TV",
+      "source": "/streams/in/YuppTV/VendharTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/VendharTV.m3u8"
+    },
+    {
+      "route": "/zee24-ghanta.m3u8",
+      "name": "Zee24 Ghanta",
+      "source": "/streams/in/YuppTV/Zee24Ghanta.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/Zee24Ghanta.m3u8"
+    },
+    {
+      "route": "/zee24-taas.m3u8",
+      "name": "Zee24 Taas",
+      "source": "/streams/in/YuppTV/Zee24Taas.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/Zee24Taas.m3u8"
+    },
+    {
+      "route": "/zee-bangla-hd.m3u8",
+      "name": "Zee Bangla HD",
+      "source": "/streams/in/YuppTV/ZeeBanglaHD.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/ZeeBanglaHD.m3u8"
+    },
+    {
+      "route": "/zee-bihar-jharkhand.m3u8",
+      "name": "Zee Bihar Jharkhand",
+      "source": "/streams/in/YuppTV/ZeeBiharJharkhand.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8"
+    },
+    {
+      "route": "/zee-marathi-hd.m3u8",
+      "name": "Zee Marathi HD",
+      "source": "/streams/in/YuppTV/ZeeMarathiHD.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/ZeeMarathiHD.m3u8"
+    },
+    {
+      "route": "/zee-telugu-hd.m3u8",
+      "name": "Zee Telugu HD",
+      "source": "/streams/in/YuppTV/ZeeTeluguHD.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/YuppTV/ZeeTeluguHD.m3u8"
+    },
+    {
+      "route": "/salaam-tv.m3u8",
+      "name": "Salaam TV",
+      "source": "/streams/in/ZMCL/SalaamTV.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/SalaamTV.m3u8"
+    },
+    {
+      "route": "/zee24-ghanta-zmcl.m3u8",
+      "name": "Zee24 Ghanta",
+      "source": "/streams/in/ZMCL/Zee24Ghanta.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/Zee24Ghanta.m3u8"
+    },
+    {
+      "route": "/zee24-kalak.m3u8",
+      "name": "Zee24 Kalak",
+      "source": "/streams/in/ZMCL/Zee24Kalak.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/Zee24Kalak.m3u8"
+    },
+    {
+      "route": "/zee24-taas-zmcl.m3u8",
+      "name": "Zee24 Taas",
+      "source": "/streams/in/ZMCL/Zee24Taas.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/Zee24Taas.m3u8"
+    },
+    {
+      "route": "/zee-bharat.m3u8",
+      "name": "Zee Bharat",
+      "source": "/streams/in/ZMCL/ZeeBharat.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/ZeeBharat.m3u8"
+    },
+    {
+      "route": "/zee-bihar-jharkhand-zmcl.m3u8",
+      "name": "Zee Bihar Jharkhand",
+      "source": "/streams/in/ZMCL/ZeeBiharJharkhand.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/ZeeBiharJharkhand.m3u8"
+    },
+    {
+      "route": "/zee-business.m3u8",
+      "name": "Zee Business",
+      "source": "/streams/in/ZMCL/ZeeBusiness.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/ZeeBusiness.m3u8"
+    },
+    {
+      "route": "/zee-delhi-ncrharyana.m3u8",
+      "name": "Zee Delhi NCRHaryana",
+      "source": "/streams/in/ZMCL/ZeeDelhiNCRHaryana.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/ZeeDelhiNCRHaryana.m3u8"
+    },
+    {
+      "route": "/zee-kannada-news.m3u8",
+      "name": "Zee Kannada News",
+      "source": "/streams/in/ZMCL/ZeeKannadaNews.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/ZeeKannadaNews.m3u8"
+    },
+    {
+      "route": "/zee-mpchhattisgarh.m3u8",
+      "name": "Zee MPChhattisgarh",
+      "source": "/streams/in/ZMCL/ZeeMPChhattisgarh.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/ZeeMPChhattisgarh.m3u8"
+    },
+    {
+      "route": "/zee-malayalam-news.m3u8",
+      "name": "Zee Malayalam News",
+      "source": "/streams/in/ZMCL/ZeeMalayalamNews.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/ZeeMalayalamNews.m3u8"
+    },
+    {
+      "route": "/zee-news.m3u8",
+      "name": "Zee News",
+      "source": "/streams/in/ZMCL/ZeeNews.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/ZeeNews.m3u8"
+    },
+    {
+      "route": "/zee-punjab-haryana.m3u8",
+      "name": "Zee Punjab Haryana",
+      "source": "/streams/in/ZMCL/ZeePunjabHaryana.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/ZeePunjabHaryana.m3u8"
+    },
+    {
+      "route": "/zee-rajasthan.m3u8",
+      "name": "Zee Rajasthan",
+      "source": "/streams/in/ZMCL/ZeeRajasthan.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/ZeeRajasthan.m3u8"
+    },
+    {
+      "route": "/zee-tamil-news.m3u8",
+      "name": "Zee Tamil News",
+      "source": "/streams/in/ZMCL/ZeeTamilNews.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/ZeeTamilNews.m3u8"
+    },
+    {
+      "route": "/zee-uputtarakhand.m3u8",
+      "name": "Zee UPUttarakhand",
+      "source": "/streams/in/ZMCL/ZeeUPUttarakhand.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/in/ZMCL/ZeeUPUttarakhand.m3u8"
+    },
+    {
+      "route": "/colors-apac.m3u8",
+      "name": "Colors APAC",
+      "source": "/streams/sg/YuppTV/ColorsAPAC.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/sg/YuppTV/ColorsAPAC.m3u8"
+    },
+    {
+      "route": "/zee-cinema-apac.m3u8",
+      "name": "Zee Cinema APAC",
+      "source": "/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8"
+    },
+    {
+      "route": "/zee-tvhdapac.m3u8",
+      "name": "Zee TVHDAPAC",
+      "source": "/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8"
+    },
+    {
+      "route": "/iam-solo.m3u8",
+      "name": "IAm SOLO",
+      "source": "/streams/us/LG/IAmSOLO.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/us/LG/IAmSOLO.m3u8"
+    },
+    {
+      "route": "/love-after-divorce.m3u8",
+      "name": "Love After Divorce",
+      "source": "/streams/us/LG/LoveAfterDivorce.m3u8",
+      "raw": "https://raw.githubusercontent.com/Kafi-1/adaptive-streams/main/streams/us/LG/LoveAfterDivorce.m3u8"
+    }
+  ]
+}
